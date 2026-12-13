@@ -3,7 +3,8 @@
 int main(void)
 {
     int (*me)(void) = main;
-    printf("learn forever...\n");
+    char *msg = "learn forever...\n";
+    printf(msg);
     me();
     return 0;
 }
